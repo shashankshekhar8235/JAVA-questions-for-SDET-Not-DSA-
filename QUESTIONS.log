@@ -1,0 +1,114 @@
+1. String Coding Questions (Most Common – 15)
+
+    Reverse a string without using built-in methods.
+
+    Reverse each word in a sentence.
+
+    Check if a string is palindrome.
+
+    Count occurrence of each character in a string.
+
+    Find duplicate characters in a string.
+
+    Remove duplicate characters from a string.
+
+    Find the first non-repeated character in a string.
+
+    Check if two strings are anagrams.
+
+    Count vowels and consonants in a string.
+
+    Find longest substring without repeating characters.
+
+    Check if a string contains only digits.
+
+    Replace spaces with %20 (URL encoding style).
+
+    Find all permutations of a string.
+
+    Convert lowercase to uppercase without using built-in methods.
+
+    Remove special characters from a string.
+
+2. Array Coding Questions (12)
+
+    Find largest element in an array.
+
+    Find second largest number.
+
+    Find missing number in an array (1–100).
+
+    Find duplicate numbers in an array.
+
+    Remove duplicates from an array.
+
+    Reverse an array without using extra array.
+
+    Find intersection of two arrays.
+
+    Find union of two arrays.
+
+    Sort an array without using Arrays.sort().
+
+    Move all zeros to the end of the array.
+
+    Find pairs with given sum in array.
+
+    Rotate array left/right by k positions.
+
+3. Java Collections Coding (Very Important for SDET – 10)
+
+    Count frequency of words in a sentence using HashMap.
+
+    Remove duplicate elements using Set.
+
+    Sort a List of integers without Collections.sort().
+
+    Find top 3 highest numbers using PriorityQueue.
+
+    Convert List to Set and remove duplicates.
+
+    Find common elements between two Lists.
+
+    Sort a Map by values.
+
+    Iterate a HashMap in 3 different ways.
+
+    Find most frequent element in a List.
+
+    Reverse a List without Collections.reverse().
+
+4. Java Logic + Math Problems (6)
+
+    Check if a number is prime.
+
+    Print Fibonacci series up to n numbers.
+
+    Find factorial using recursion.
+
+    Swap two numbers without third variable.
+
+    Check if a number is Armstrong number.
+
+    Find GCD of two numbers.
+
+5. OOP Based Coding (5)
+
+    These test design thinking, which is important for SDET.
+
+    Create a Bank Account class with deposit and withdraw methods.
+
+    Implement method overloading for calculator operations.
+
+    Create abstract class Vehicle and implement Car and Bike.
+
+    Implement interface Shape with Circle and Rectangle.
+
+    Demonstrate method overriding with runtime polymorphism.
+
+6. Automation-Oriented Coding (4)
+
+    Read a .properties config file in Java.
+
+    Parse a JSON API response and extract values.
+
